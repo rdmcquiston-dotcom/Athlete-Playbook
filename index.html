@@ -2469,7 +2469,7 @@
   modal.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('open'); });
 
   document.getElementById('btn-download-icons').addEventListener('click', () => {
-    [192, 512].forEach(size => {
+    [512].forEach(size => {
       const a = document.createElement('a');
       a.href = drawNikeAppIcon(size);
       a.download = `icon-${size}.png`;
